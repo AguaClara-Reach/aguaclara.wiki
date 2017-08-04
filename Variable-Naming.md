@@ -14,6 +14,7 @@ dimensionless | coagulant | coag | coag
 L2/3 (m^⅔) | collision potential | CP | coll_pot
 L (m) | diameter | D | diam
 dimensionless | drain channel | DC | drain_channel
+dimensionless | 
 dimensionless | expansion | e | exp
 L (m) | pipe roughness | E | pipe_rough
 dimensionless | elbow | el | elbow
@@ -54,9 +55,11 @@ dimensionless | Reynold's number | Re | re
 M/L3 (kg/m³) | density | Rho/ρ | rho
 dimensionless | rapid mix | Rm | rapid_mix
 L (m) | space between components | S | space
-dimensionless | siphon | siphon | siphon 
+dimensionless | schedule | Sch | sched
 dimensionless | standard dimension ratio | SDR | sdr
 dimensionless | sedimentation tank | sed | sed
+dimensionless | siphon | siphon | siphon 
+dimensionless | specification | Spec | spec
 L (m) | thickness | T | thickness
 T (s) | time | Ti | time
 L/T (m/s) | velocity | V | vel
