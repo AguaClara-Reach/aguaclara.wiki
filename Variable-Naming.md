@@ -15,12 +15,12 @@ dimensionless | coagulant | coag | coag
 L2/3 (m^⅔) | collision potential | CP | coll_pot
 L (m) | diameter | D | diam
 dimensionless | drain channel | DC | drain_channel
-dimensionless | 
 dimensionless | expansion | e | exp
 L (m) | pipe roughness | E | pipe_rough
 dimensionless | elbow | el | elbow
 L2/T3 (m²/s³) | energy dissipation rate | ED/Epsilon/ε | energy_dis
 dimensionless | enumerated type | EN | en
+dimensionless | effective size | ES | effective_size
 dimensionless | estimate | est | est
 dimensionless | entrance tank | Et | ent_tank
 dimensionless | friction factor  | f | fric
