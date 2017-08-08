@@ -51,6 +51,7 @@ dimensionless | outlet | Outlet | outlet
 M/(LT2) (kg/(ms²)) | pressure | P | pressure
 dimensionless | shape factor | Phi/Φ | shape_factor
 dimensionless | dimensionless geometric ratio | Pi/Π/Ratio | ratio
+dimensionless | porosity | ε | porosity
 L3/T (m³/s) | flow | Q | flow
 L (m) | radius | R | radius
 dimensionless | Reynold's number | Re | re
