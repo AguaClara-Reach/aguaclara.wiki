@@ -6,6 +6,7 @@ L (m) | amplitude | Amp | amp
 Degrees (°)| angle | AN | angle
 dimensionless | average | ave | ave
 L (m) | perpendicular distance between components (center to center) | B | dist_center
+dimensionless | backwash | BW | backwash
 dimensionless | basis of design | bod | design_basis
 dimensionless | branch | Branch | branch 
 M/L3 (kg/m³) | concentration | C | conc
@@ -38,6 +39,7 @@ L (m) | length | L *or* L_l *or* L_s | length
 dimensionless | linear flow orifice meter | Lfom | lfom
 L (m) | locations | Loc | loc
 M (kg) | mass | M | mass
+dimensionless | manifold | Man | manifold
 dimensionless | maximum | Max | max
 dimensionless | minimum | Min | min 
 M (kg) | molecular weight | MW | mol_wt
