@@ -64,6 +64,7 @@ dimensionless | siphon | siphon | siphon
 dimensionless | specification | Spec | spec
 L (m) | thickness | T | thickness
 T (s) | time | Ti | time
+dimensionless | uniformity coefficient | UC | uniformity_coeff
 L/T (m/s) | velocity | V | vel
 L3 (m³) | volume | Vol | vol
 L (m) | width | W | width
