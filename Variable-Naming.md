@@ -1,31 +1,31 @@
 Dimension | Description | Symbol (Mathcad) | Symbol (Python)
 --- | --- | --- | ---
-L2 (m²) | area | A | area
-dimensionless | autoCAD command string | AC | ac
-L (m) | amplitude | Amp | amp
-Degrees (°)| angle | AN | angle
+L2 (m²) | area | A | Area
+dimensionless | autoCAD command string | AC | Ac
+L (m) | amplitude | Amp | Amp
+Degrees (°)| angle | AN | Angle
 dimensionless | average | ave | ave
-L (m) | perpendicular distance between components (center to center) | B | dist_center
-dimensionless | backwash | BW | backwash
+L (m) | perpendicular distance between components (center to center) | B | DistCenter
+dimensionless | backwash | BW | Backwash
 dimensionless | basis of design | bod | design_basis
 dimensionless | branch | Branch | branch 
-M/L3 (kg/m³) | concentration | C | conc
-dimensionless | chemical dose controller | CDC | cdc
-dimensionless | coagulant | coag | coag
-L2/3 (m^⅔) | collision potential | CP | coll_pot
-L (m) | diameter | D | diam
-dimensionless | drain channel | DC | drain_channel
+M/L3 (kg/m³) | concentration | C | Conc
+dimensionless | chemical dose controller | CDC | Cdc
+dimensionless | coagulant | coag | Coag
+L2/3 (m^⅔) | collision potential | CP | CollPot
+L (m) | diameter | D | Diam
+dimensionless | drain channel | DC | DrainChannel
 dimensionless | expansion | e | exp
-L (m) | pipe roughness | E | pipe_rough
-dimensionless | elbow | el | elbow
-L2/T3 (m²/s³) | energy dissipation rate | ED/Epsilon/ε | energy_dis
+L (m) | pipe roughness | E | PipeRough
+dimensionless | elbow | el | Elbow
+L2/T3 (m²/s³) | energy dissipation rate | ED/Epsilon/ε | EnergyDis
 dimensionless | enumerated type | EN | en
-dimensionless | effective size | ES | effective_size
+dimensionless | effective size | ES | EffectiveSize
 dimensionless | estimate | est | est
-dimensionless | entrance tank | Et | ent_tank
-dimensionless | friction factor  | f | fric
-L (m) | freeboard | FB | freeboard
-dimensionless | stacked rapid sand filter | Fi | filter
+dimensionless | entrance tank | Et | EntTank
+dimensionless | friction factor  | f | Fric
+L (m) | freeboard | FB | Freeboard
+dimensionless | stacked rapid sand filter | Fi | Filter
 dimensionless | flocculator | floc | floc
 L (m) | height (includes freeboard) | H | height
 L (m) | headloss due to expansion | HE | headloss_exp
