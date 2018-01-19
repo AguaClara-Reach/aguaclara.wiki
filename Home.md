@@ -1,1 +1,1 @@
-Welcome to the AguaClara_design wiki!
+Welcome to the aide_design wiki!
