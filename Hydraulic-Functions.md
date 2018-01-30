@@ -21,7 +21,6 @@ Gt_BOD = 37000
 
 ### water depth at the end of flocculator where it flows into the inlet channel of the sedimentation tank
 height_floc_end = 2 * u.m
-$$five$$
 
 ### This is the estimate for larger plants where the flocculator is as long as the sedimentation tanks. For lower flow plants we will need to reduce this length because of the constraint that the channels must be wide enough to construct.
 length_channel_max = 6 * u.m
