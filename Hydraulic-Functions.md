@@ -4,14 +4,6 @@
 
   - [Entrance Tank and LFOM](#entrance-tank-and-lfom)
   - [Flocculator](#flocculator)
-    - [Constants](#constants)
-    - [water depth at the end of flocculator where it flows into the inlet channel of the sedimentation tank](#water-depth-at-the-end-of-flocculator-where-it-flows-into-the-inlet-channel-of-the-sedimentation-tank)
-    - [This is the estimate for larger plants where the flocculator is as long as the sedimentation tanks. For lower flow plants we will need to reduce this length because of the constraint that the channels must be wide enough to construct.](#this-is-the-estimate-for-larger-plants-where-the-flocculator-is-as-long-as-the-sedimentation-tanks-for-lower-flow-plants-we-will-need-to-reduce-this-length-because-of-the-constraint-that-the-channels-must-be-wide-enough-to-construct)
-    - [minimum and maximum ratios of distance between expansions to baffle spacing](#minimum-and-maximum-ratios-of-distance-between-expansions-to-baffle-spacing)
-    - [width of the polycarbonate sheets used to make baffles](#width-of-the-polycarbonate-sheets-used-to-make-baffles)
-    - [this is a reasonable constraint to keep the channel constructable by humans](#this-is-a-reasonable-constraint-to-keep-the-channel-constructable-by-humans)
-    - [expansion minor loss coefficient for 180 degree bend](#expansion-minor-loss-coefficient-for-180-degree-bend)
-- [this is the minimum temperature of the raw water](#this-is-the-minimum-temperature-of-the-raw-water)
   - [Sedimentation Tank](#sedimentation-tank)
   - [Filter](#filter)
 
