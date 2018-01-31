@@ -21,7 +21,7 @@
   <!-- Monroe - is step 2 necessary in Python? How should we split up the work between YAML, Fusion, and Python? -->
   <!-- Minimum number of channels is 2 -->
 2. Calculate the length of flocculator channels:
-  <br> User Inputs: headloss, collision potential, temperature, plant flow rate
+  <br> User Inputs: volume
   <br> Constants: minimum flocculator width (for construction), depth of water at end of flocculator
   <br> Outputs: length of channel
   <!-- Again we're not sure which of these calculations should go in Python -->
