@@ -10,23 +10,27 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Entrance Tank and LFOM
-
+1. Calculate total volume of entrance tank:
+  <!--this volume needs to take into account both the volume of water required
+  for an ET, but also the volume of ETF that the ET will take up (because it is
+  necessary in the later flocculator calculations) -->
+  <br> we do not know how to do this yet. note that this must include the LFOM
+2.
 ## Flocculator
 ### Channel Design
 <!-- this is an estimate because it doesn't take into account drop in water height, is there a more exact method we should use -->
-1. Calculate total volume of flocculator:
+1. Calculate total water volume of flocculator:
   <br> User Inputs: headloss, collision potential, temperature, plant flow rate
   <br> Constants: kinematic viscosity
   <br> Outputs: volume
   <!-- Monroe - is step 2 necessary in Python? How should we split up the work between YAML, Fusion, and Python? -->
   <!-- Minimum number of channels is 2 -->
-2. Calculate the length of flocculator channels:
-  <br> User Inputs: volume
-  <br> Constants: minimum flocculator width (for construction), depth of water at end of flocculator
-  <br> Outputs: length of channel
-  <!-- Again we're not sure which of these calculations should go in Python -->
+2. Calculate total volume of ETF (Entrance Tank, LFOM, and Flocculator structure):
+  <br> Inputs: total water volume of flocculator and total volume of ET
+  <br>
+  <br>
 3. Calculate total width of flocculator channels:
-  <br> User Inputs: volume, length
+  <br> Inputs: total volume of ETF, length of flocculator
   <br> Constants: depth of water at end of flocculator
   <br> Outputs: total width
 4. Calculate minimum channel width to ensure H/S > 3:
@@ -34,12 +38,17 @@
   <br> Constants: kinematic viscosity, minimum ratio of distance between expansions and baffle spacing, vena contracta orifice ratio, depth of water at end of flocculator, minimum flocculator width (for construction) <!-- need to compare constructability constraint with H/S constraint and take the largest --> <br> Outputs: minimum channel width
   <!-- pretty sure we can do this outside of Python -->
 5. Calculate number of channels:
-  <br> User Inputs: total width, minimum channel width
+  <br> Inputs: total width, minimum channel width
   <br> Outputs: number of channels
+  <br> Equation: floor(total width/minimum channel width/2) * 2
   <!-- Even though this is geometric we think we need it for the baffle design -->
 6. Calculate actual channel width:
   <br> User Inputs: total width, number of channels
   <br> Outputs: actual channel width
+7. Calculate the length of the ET (volume including LFOM and sloped bottoms)
+<!-- We do not know if this is the correct equation but we think this is the right approach -->
+  <br> Eq: total vol of ETF / (channel width * (water depth at end + headloss)
+  <br>
 
 ### Baffle Design
   <!-- based on the largest allowable H/S ratio -->
