@@ -1,5 +1,5 @@
-#Flocculator, Entrance Tank, and LFOM
-##LFOM Head Loss
+# Flocculator, Entrance Tank, and LFOM
+## LFOM Head Loss
 The head loss of the LFOM is currently an optional input. In the old design engine the head loss was calculated based on plant flow rate, so recreating this calculation would improve the design over the constant of 20 cm that is currently used.
 
 ##Entrance Tank Length
