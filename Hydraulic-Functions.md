@@ -15,6 +15,7 @@
   for an ET, but also the volume of ETF that the ET will take up (because it is
   necessary in the later flocculator calculations) -->
   <br> we do not know how to do this yet. note that this must include the LFOM
+
 2.
 ## Flocculator
 ### Channel Design
