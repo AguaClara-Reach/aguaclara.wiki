@@ -76,4 +76,18 @@
 
 ## Sedimentation Tank
 
+To Do:
+- constants.py
+   - Add "BOD" onto basis of design parameters 
+      - Specifically for the diffusers. 
+- H2Flows 4540 final project
+   - Add and check input variables
+   - Take Inlet Width and Outlet Width and incorporate this into `constants.py` file as BOD parameters
+- sed.yaml
+   - Update the sed.yaml to reflect Inlet Width and Outlet Width from h2Flows
+   - Populate sed.yaml with all knowns 
+   - Ensure that all parameters required are present
+- sed.py
+   - write necessary functions 
+
 ## Filter
