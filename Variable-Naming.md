@@ -10,7 +10,7 @@ dimensionless | Channel | channel | chan
 M/L3 (kg/m³) | concentration | C | conc
 dimensionless | chemical dose controller | CDC | cdc
 dimensionless | coagulant | coag | coag
-L2/3 (m^⅔) | collision potential | CP | coll_pot
+L2/3 (m⅔) | collision potential | CP | coll_pot
 L (m) | depth | Z *or* ZW *or* HW  | depth
 L (m) | diameter | D | D
 dimensionless | drain channel | DC | drain_chan
