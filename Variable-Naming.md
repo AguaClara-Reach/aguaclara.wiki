@@ -35,6 +35,7 @@ dimensionless | minor loss coefficient | K | k_minor
 L (m) | length | L *or* L_l *or* L_s | L
 dimensionless | linear flow orifice meter | Lfom | lfom
 M (kg) | mass | M | mass
+dimensionless | module | Mod | mod
 dimensionless | manifold | Man | man
 dimensionless | maximum | Max | max
 dimensionless | minimum | Min | min 
