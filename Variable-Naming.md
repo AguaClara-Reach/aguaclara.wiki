@@ -31,7 +31,7 @@ L (m) | headloss due to friction | HF | hl_fric
 L (m) | headloss | HL | hl
 L (m) | inner diameter | ID | ID
 dimensionless | Inlet | Inlet | inlet 
-dimensionless | minor loss coefficient | K | k_minor
+dimensionless | minor loss coefficient | K | K_minor
 L (m) | length | L *or* L_l *or* L_s | L
 dimensionless | linear flow orifice meter | Lfom | lfom
 M (kg) | mass | M | mass
