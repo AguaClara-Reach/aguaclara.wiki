@@ -13,6 +13,7 @@ dimensionless | coagulant | coag | coag
 L<sup>2/3</sup> (m<sup>2/3</sup>) | collision potential | CP | coll_pot
 L (m) | depth | Z *or* ZW *or* HW  | depth
 L (m) | diameter | D | D
+dimensionless | diffuser | diffuser | diffuser
 L (m) | distance | dist | dist
 dimensionless | drain channel | DC | drain_chan
 dimensionless | expansion | e | expansion
