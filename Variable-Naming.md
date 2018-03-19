@@ -32,6 +32,7 @@ L (m) | headloss | HL | hl
 L (m) | inner diameter | ID | ID
 dimensionless | Inlet | Inlet | inlet 
 dimensionless | minor loss coefficient | K | K_minor
+dimensionless | launder | Launder | exit_man
 L (m) | length | L *or* L_l *or* L_s | L
 dimensionless | linear flow orifice meter | Lfom | lfom
 M (kg) | mass | M | mass
