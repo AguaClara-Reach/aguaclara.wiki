@@ -26,7 +26,7 @@ L (m) | freeboard | FB | freeboard
 dimensionless | stacked rapid sand filter | Fi | filter
 dimensionless | flocculator | floc | floc
 L (m) | height (includes freeboard) | H | H
-L (m) | headloss due to expansion | HE | hl_exp
+L (m) | headloss due to expansion | HE | hl_expansion
 L (m) | headloss due to friction | HF | hl_fric
 L (m) | headloss | HL | hl
 L (m) | inner diameter | ID | ID
