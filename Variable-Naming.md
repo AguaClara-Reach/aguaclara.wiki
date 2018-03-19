@@ -28,11 +28,13 @@ L (m) | freeboard | FB | freeboard
 dimensionless | stacked rapid sand filter | Fi | filter
 dimensionless | flocculator | floc | floc
 L (m) | height (includes freeboard) | H | H
+dimensionless | height to spacing | HS | HS
+dimensionless | height to width | HW | HW
 L (m) | headloss due to expansion | HE | hl_expansion
 L (m) | headloss due to friction | HF | hl_fric
 L (m) | headloss | HL | hl
 L (m) | inner diameter | ID | ID
-dimensionless | Inlet | Inlet | inlet 
+dimensionless | inlet | Inlet | inlet 
 dimensionless | minor loss coefficient | K | K_minor
 dimensionless | launder | Launder | exit_man
 L (m) | length | L *or* L_l *or* L_s | L
