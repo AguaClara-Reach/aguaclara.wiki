@@ -1,5 +1,6 @@
 Dimension | Description | Symbol (Mathcad) | Symbol (Python)
 --- | --- | --- | ---
+dimensionless | aggregate | | agg
 L<sup>2</sup> (m²) | area | A | A
 Degrees (°)| angle | AN | angle
 dimensionless | average | ave | avg
