@@ -17,7 +17,7 @@ L (m) | diameter | D | D
 dimensionless | diffuser | diffuser | diffuser
 L (m) | distance | dist | dist
 dimensionless | drain channel | DC | drain_chan
- | drill bit length? | | drill_bits
+ | | drill bit length? | | drill_bits
 dimensionless | expansion | e | expansion
 L (m) | pipe roughness | E | pipe_rough
 dimensionless | elbow | el | elbow
