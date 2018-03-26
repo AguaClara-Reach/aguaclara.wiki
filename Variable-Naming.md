@@ -72,6 +72,7 @@ dimensionless | specification | Spec | spec
 Kelvin (K) | temperature | ? | temp
 L (m) | thickness | T | thickness
 T (s) | time | Ti | time
+? | total of specified measurement | _tot | total
 dimensionless | uniformity coefficient | UC | uniformity_coeff
 L/T (m/s) | velocity | V | vel
 L<sup>3</sup> (m³) | volume | Vol | vol
