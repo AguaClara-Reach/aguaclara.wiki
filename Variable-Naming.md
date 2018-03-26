@@ -13,6 +13,7 @@ dimensionless | chemical dose controller | CDC | cdc
 dimensionless | coagulant | coag | coag
 L<sup>2/3</sup> (m<sup>2/3</sup>) | collision potential | CP | coll_pot
 L (m) | depth | Z *or* ZW *or* HW  | depth
+L (m) | The depth of water at the end of the flocculator | depth_end | depth_end
 L (m) | diameter | D | D
 dimensionless | diffuser | diffuser | diffuser
 L (m) | distance | dist | dist
@@ -29,6 +30,7 @@ dimensionless | friction factor  | f | fric
 L (m) | freeboard | FB | freeboard
 dimensionless | stacked rapid sand filter | Fi | filter
 dimensionless | flocculator | floc | floc
+? | Target collision potential | Gt | Gt
 L (m) | height (includes freeboard) | H | H
 dimensionless | height to spacing | HS | HS
 dimensionless | height to width | HW | HW
