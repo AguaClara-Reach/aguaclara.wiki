@@ -11,6 +11,12 @@ Update the docstrings for every function to comply with the numpy standard. Ensu
 ## Optional inputs in GUI
 The former "expert input" values can be used in a optional inputs drop down in GUI for customization or so people can play with different plant parameters and see how the plant design changes. 
 
+## Remove unit wrappers from all functions
+Remove unit wrappers and any unnecessary ```.magnitude``` conversions within the function calculation. Add ```.to``` to every function return.
+
+## Clean up ```constants.py``` 
+Remove anything that is not a universal constant. Universal constants include gravity, vena contracta coefficients, K minor values, and other things that are physically dominated. All other things should be in a YAML dictionary.
+
 ## Object-oriented Programming
 Convert the dictionaries to classes so that each unit process has the attributes of the dictionary and the methods which are currently functions in the Python script.
 
