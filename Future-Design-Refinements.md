@@ -11,6 +11,9 @@ Update the docstrings for every function to comply with the numpy standard. Ensu
 ## Optional inputs in GUI
 The former "expert input" values can be used in a optional inputs drop down in GUI for customization or so people can play with different plant parameters and see how the plant design changes. 
 
+## Object-oriented Programming
+Convert the dictionaries to classes so that each unit process has the attributes of the dictionary and the methods which are currently functions in the Python script.
+
 # Entrance Tank, LFOM, and Flocculator
 ## Entrance Tank Length
 The length of the entrance tank is defined in optional inputs as the maximum length possible (the length needed for a 60 L/s plant). An improved design would use the plant flow rate and other hydraulic parameters to determine a variable rather than constant length for the entrance tank.
