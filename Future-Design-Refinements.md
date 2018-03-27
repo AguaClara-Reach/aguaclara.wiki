@@ -8,6 +8,9 @@ Different countries have access to different materials. For example, in the Math
 ## Complete Documentation
 Update the docstrings for every function to comply with the numpy standard. Ensure that doctests are added to the docstrings as well.
 
+## Optional inputs in GUI
+The former "expert input" values can be used in a optional inputs drop down in GUI for customization or so people can play with different plant parameters and see how the plant design changes. 
+
 # Entrance Tank, LFOM, and Flocculator
 ## Entrance Tank Length
 The length of the entrance tank is defined in optional inputs as the maximum length possible (the length needed for a 60 L/s plant). An improved design would use the plant flow rate and other hydraulic parameters to determine a variable rather than constant length for the entrance tank.
