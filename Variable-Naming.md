@@ -58,6 +58,7 @@ M/(LT<sup>2</sup>) (kg/(ms²)) | pressure | P | P
 dimensionless | shape factor | Phi/Φ | shape_factor
 dimensionless | dimensionless geometric ratio | Pi/Π/Ratio | ratio
 dimensionless | porosity | ε | porosity
+L (m) | pressure recovery | PR | pr
 L<sup>3</sup>/T (m³/s) | flow | Q | Q
 L (m) | radius | R | R
 dimensionless | Reynold's number | Re | re
