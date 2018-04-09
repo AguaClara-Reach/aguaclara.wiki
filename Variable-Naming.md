@@ -70,7 +70,7 @@ dimensionless | standard dimension ratio | SDR | sdr
 dimensionless | sedimentation tank | sed | sed_tank
 dimensionless | siphon | siphon | siphon 
 dimensionless | specification | Spec | spec
-Kelvin (K) | temperature | ? | temp
+Kelvin (K) | temperature | T *or* temp | temp
 L (m) | thickness | T | thickness
 T (s) | time | Ti | time
  | total of specified measurement | tot | tot
