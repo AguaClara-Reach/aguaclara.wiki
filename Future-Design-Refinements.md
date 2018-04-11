@@ -29,3 +29,7 @@ The head loss of the LFOM is currently an optional input. In the old design engi
 
 ## LFOM Top Row Orifice Area
 Currently this function uses an approximation in order to avoid integration, but using the SymPy package the more complete method used in Mathcad which employs integration could be implemented.
+
+# Filter
+## Angle of Repose
+Our current failure mode to determine head loss through the backwash layer depends on an assumed angle of repose for wet sand of 45 degrees. The actual angle is 15 degrees, so it would be useful to have the ability to change this angle in the design process. That should create smaller trunks and larger orifices (both of which would make fabrication easier).
