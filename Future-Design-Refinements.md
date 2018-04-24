@@ -30,6 +30,10 @@ The head loss of the LFOM is currently an optional input. In the old design engi
 ## LFOM Top Row Orifice Area
 Currently this function uses an approximation in order to avoid integration, but using the SymPy package the more complete method used in Mathcad which employs integration could be implemented.
 
+# Sedimentation
+## Plate Settler Support Structure
+The current AutoCAD drawings do not reflect the current design for the plate settler support structure. The current system uses a 3-inch longitudinal structure supported by 2-inch cross supports. See ![this photo from Honduras] (https://photos.google.com/share/AF1QipM9Wze_ZxLdIxay0eFwpu0pFFOPkj_bpDB3tW-XMUTkrhtWQ81WoRHGYZCgog74Rg/photo/AF1QipM95kYe6-0t1tN8eXHQiqc59mtUlj5kqv5NLDVD?key=NWx5YWtVckJqWUZoVHNXMnlaWk9zTU9pN282STl3) of the Fall 2017 most updated version. Future design code and template work should reflect this change.
+
 # Filter
 ## Angle of Repose
 Our current failure mode to determine head loss through the backwash layer depends on an assumed angle of repose for wet sand of 45 degrees. The actual angle is 15 degrees, so it would be useful to have the ability to change this angle in the design process. That should create smaller trunks and larger orifices (both of which would make fabrication easier).
