@@ -1,5 +1,3 @@
-# Usage During Development
-
 As `aide_design` is being developed, you may run into errors due to discrepancies between the `master` branch (which is the code that is installed onto your computer when you run `pip install aide_design`) and the `filter_design` branch (which is the code that is currently being written and will be completed soon). If you're experiencing problems when using `aide_design`, follow the steps in this guide to change to the development version.
 
 **Note**: While this may resolve some issues, the development version is not perfect. If errors persist, first check your own code, then open an [issue](https://github.com/AguaClara/aide_design/issues/new).
