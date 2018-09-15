@@ -43,6 +43,7 @@ dimensionless | minor loss coefficient | K | K_minor
 dimensionless | launder | Launder | exit_man
 L (m) | length | L *or* L_l *or* L_s | L
 dimensionless | linear flow orifice meter | Lfom | lfom
+dimensionless | low flow plant | | lfp
 M (kg) | mass | M | mass
 dimensionless | module | Mod | mod
 dimensionless | manifold | Man | man
