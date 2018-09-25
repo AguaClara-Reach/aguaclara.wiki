@@ -1,7 +1,11 @@
+In designs for AguaClara water treatment plants and components, we use hundreds of different constants, variables, and dimensions! This guide aims to standardize how these variables are named, so that future contributors (like you!) can more easily work with plant designs.
+
+# Name
+
 Dimension | Description | Symbol (Mathcad) | Symbol (Python)
 --- | --- | --- | ---
 dimensionless | aggregate | | agg
-L<sup>2</sup> (m²) | area | A | A
+L<sup>2</sup> (m<sup>2</sup>) | area | A | A
 Degrees (°)| angle | AN | angle
 dimensionless | average | ave | avg
 L (m) | perpendicular distance between components (center to center) | B | B
