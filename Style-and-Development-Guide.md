@@ -1,5 +1,3 @@
-# Style and Documentation Guide
-
 ## Naming Conventions
 When possible, follow [Python's Style Guide (PEP 8)](https://www.python.org/dev/peps/pep-0008/#naming-conventions). In particular:  
 Global Variables within a file should be UPPER_CASE_WITH_UNDERSCORES.  
