@@ -1,6 +1,6 @@
 <h1>Table of Contents</h1>
 
-<a href="https://github.com/AguaClara/aguaclara_tutorial/wiki">Home</a>
+<a href="https://github.com/AguaClara/aguaclara/wiki">Home</a>
 
 <details>
   <summary>
