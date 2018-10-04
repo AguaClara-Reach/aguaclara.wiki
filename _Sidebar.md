@@ -29,7 +29,7 @@
 
 <details>
   <summary>
-    <a href="">Tutorials</a>
+    <a href="https://github.com/AguaClara/aguaclara/wiki/Tutorials">Tutorials</a>
   </summary>
   <br>
   <ul>
