@@ -43,5 +43,3 @@
   </ul>
 </details>
 <br>
-
-<a href="https://github.com/AguaClara/aguaclara/wiki/Usage-During-Development">Usage During Development</a>
