@@ -2,9 +2,11 @@
 
 <a href="https://github.com/AguaClara/aguaclara/wiki">Home</a>
 
+<a href="https://github.com/AguaClara/aguaclara/wiki/About-the-Developers">About the Developers</a>
+
 <details>
   <summary>
-    <a href="">Development</a>
+    <a href="">Contributing to AguaClara</a>
   </summary>
   <br>
   <ul>
@@ -29,7 +31,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/AguaClara/aguaclara/wiki/Tutorials">Tutorials</a>
+    <a href="https://github.com/AguaClara/aguaclara/wiki/Tutorials">Using AguaClara</a>
   </summary>
   <br>
   <ul>
