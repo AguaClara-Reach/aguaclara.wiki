@@ -31,7 +31,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/AguaClara/aguaclara/wiki/Tutorials">Using AguaClara</a>
+    <a href="https://github.com/AguaClara/aguaclara/wiki/Using-the-AguaClara-Package">Using AguaClara</a>
   </summary>
   <br>
   <ul>
