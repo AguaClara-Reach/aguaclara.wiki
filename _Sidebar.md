@@ -38,10 +38,6 @@
     <li>
       <a href="https://github.com/AguaClara/aguaclara/wiki/Git,-Text-Editors,-and-Bash">Git, Text Editors, and Bash</a>
     </li>
-    <br>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara/wiki/Graphing-ProCoDA-Data">Graphing ProCoDA Data</a> 
-    </li>
   </ul>
 </details>
 <br>
