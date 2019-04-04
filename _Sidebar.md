@@ -28,16 +28,3 @@
   </ul>
 </details>
 <br>
-
-<details>
-  <summary>
-    <a href="https://github.com/AguaClara/aguaclara/wiki/Using-the-AguaClara-Package">Using AguaClara</a>
-  </summary>
-  <br>
-  <ul>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara/wiki/Git,-Text-Editors,-and-Bash">Git, Text Editors, and Bash</a>
-    </li>
-  </ul>
-</details>
-<br>
