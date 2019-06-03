@@ -1,30 +1,11 @@
-<h1>Table of Contents</h1>
+# Table of Contents
 
-<a href="https://github.com/AguaClara/aguaclara/wiki">Home</a>
+[Home](https://github.com/AguaClara/aguaclara/wiki)
 
-<a href="https://github.com/AguaClara/aguaclara/wiki/About-the-Developers">About the Developers</a>
+[About the Developers](https://github.com/AguaClara/aguaclara/wiki/About-the-Developers)
 
-<details>
-  <summary>
-    <a href="">Contributing to AguaClara</a>
-  </summary>
-  <br>
-  <ul>
-    <li> 
-      <a href="https://github.com/AguaClara/aguaclara/wiki/Design-Variable-Naming-Conventions">Design Variable Naming Conventions</a>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara/wiki/Development-Guide">Development Guide</a>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara/wiki/Future-Design-Refinements">Future Design Refinements</a>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/AguaClara/aguaclara/wiki/Hydraulic-Functions">Hydraulic Functions</a>
-    </li>
-  </ul>
-</details>
-<br>
+Contributing to AguaClara
+[Design Variable Naming Conventions](https://github.com/AguaClara/aguaclara/wiki/Design-Variable-Naming-Conventions)
+[Development Guide](https://github.com/AguaClara/aguaclara/wiki/Development-Guide)
+[Future Design Refinements](https://github.com/AguaClara/aguaclara/wiki/Future-Design-Refinements)
+[Hydraulic Functions](https://github.com/AguaClara/aguaclara/wiki/Hydraulic-Functions)
