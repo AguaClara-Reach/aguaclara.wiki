@@ -10,7 +10,7 @@ These are designs that were created in 2017.
 * [54 L/s plant](http://designserver.cee.cornell.edu/Designs/EtFlocSedFi/7667/54Lps/Index.html)
 * [60 L/s plant](http://designserver.cee.cornell.edu/Designs/EtFlocSedFi/7667/60Lps/Index.html)
 
-1. Designs that are less optimal because they don't use maximum size sed tanks.
+2. Designs that are less optimal because they don't use maximum size sed tanks.
 * [20 L/s plant](http://designserver.cee.cornell.edu/Designs/EtFlocSedFi/7667/20Lps/Index.html)
 * [40 L/s plant](http://designserver.cee.cornell.edu/Designs/EtFlocSedFi/7667/40Lps/Index.html)
 * [50 L/s plant](http://designserver.cee.cornell.edu/Designs/EtFlocSedFi/7667/50Lps/Index.html)
