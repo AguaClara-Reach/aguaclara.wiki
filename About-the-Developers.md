@@ -1,5 +1,5 @@
-## Research Advisor
-Eldor Bekpulatov (eb654)
+## Research Advisors
+Oliver Leung (oal22) and Ryan Richardson (rrr225)
 
 # AIDE Design Subteam
 ### Team Goal
@@ -22,11 +22,24 @@ Click here to view [AIDE Design's team page](https://github.com/orgs/AguaClara/t
 
 # Research IT Subteam
 ### Team Goal
-To develop and gatekeep the "research" subpackage as a repository of functions useful to AguaClara research subteams. As of now, these functions perform calculations for determining experimental parameters and for data analysis.
+To develop and maintain the Research and Core subpackages as collections of functions and classes for chemical, physical, and hydraulic modeling, experimental design, and data analysis.
+
+### Team Members
 * Hannah Si (hs649)
-* Irena Gao (ijg24)
+* Arianna Curillo (asc327)
+* Annabel Lin (all327)
 
 Click here to view [Research IT's team page](https://github.com/orgs/AguaClara/teams/research-it).
 
 ### Presentations:
-* [Symposium Fall 2018](https://docs.google.com/presentation/d/1-QoraHOuBclcI7XyuwIauJNM1GMI7-DfFRD7bjVgbuA/edit#slide=id.g454201bc9b_0_41)
+#### Fall 2020
+* [Symposium Fall 2020](https://docs.google.com/presentation/d/1XeAFKjz8TOmNrJUEjM03ifaPplwPDHwqZJWcz90hYm8/edit?usp=sharing)
+#### Fall 2019
+* [Final Presentation Fall 2019](https://docs.google.com/presentation/d/1HJrZ10SFkmXYvfoSvlmXB-HWWLU0OqDf3KEWKfgEl74/edit?usp=sharing)
+* [Symposium Fall 2019](https://docs.google.com/presentation/d/1dxQV9j6wC62DiijFj3VriJlY8NwyuST3MBy86Q-wHjo/edit?usp=sharing)
+#### Spring 2019
+* [Final Presentation Spring 2019](https://docs.google.com/presentation/d/1ojCepWty8GqnIkV6MtxIvCmhgaG23HhkDyYK90PlIL8/edit?usp=sharing)
+* [Symposium Spring 2019](https://docs.google.com/presentation/d/1Dhtq6SJh5dBlsg01p5z3nUuCZOCag687mskVJO5EE10/edit?usp=sharing)
+#### Fall 2018
+* [Final Presentation Fall 2018](https://docs.google.com/presentation/d/1-QoraHOuBclcI7XyuwIauJNM1GMI7-DfFRD7bjVgbuA/edit?usp=sharing)
+* [Symposium Fall 2018](https://docs.google.com/presentation/d/1TwCIavRS4-H2GNFdUGRHLvQx1ZIpAdIK3Ce4uhv-Dnc/edit?usp=sharing)
