@@ -1,28 +1,9 @@
-## Research Advisors
-Oliver Leung (oal22) and Ryan Richardson (rrr225)
-
-# AIDE Design Subteam
-### Team Goal
-To create a minimum viable product of the aide_design package which will calculate the parameters required to design an AguaClara plant in Fusion 360.
-
-The package will take in user inputs from AIDE GUI and output a YAML file which contains the design parameters that can be parsed by AIDE Draw in order to update the Fusion templates.
-
-### Team Members
-* Oliver Leung (oal22)
-* Anishka Singh (as2643)
-* Clare O'Connor (ceo45)
-* Swastik Chaki (sc2267)
-
-Click here to view [AIDE Design's team page](https://github.com/orgs/AguaClara/teams/aide-design).
-
-### Presentations:
-* [Symposium Spring 2018](https://docs.google.com/presentation/d/1xEBxtsFOj9Vg3OqsJGKg5XGnLqnIBJ-bhff2sCJpQ-Q/edit?usp=sharing)
-* [Final Presentation Spring 2018](https://docs.google.com/presentation/d/1Wkr5UVobI0_qREkohgd2Pfmd97fylJNqvvzmdIT-oUc/edit?usp=sharing)
-
+# Intro
+Currently, the AguaClara package is maintained primarily by the Research IT subteam at AguaClara Cornell. However, the `aguaclara.design` modules, which contain code to validate outputs of the AguaClara Infrastructure Design Engine (AIDE), and some of the `aguaclara.core` modules were built by the previous AIDE Design subteam. Contacts and additional information about active contributors are provided below.
 
 # Research IT Subteam
 ### Team Goal
-To develop and maintain the Research and Core subpackages as collections of functions and classes for chemical, physical, and hydraulic modeling, experimental design, and data analysis.
+To develop and maintain the `aguaclara.research` and `aguaclara.core` modules as collections of functions and classes for chemical, physical, and hydraulic modeling, experimental design, and data analysis.
 
 ### Team Members
 * Hannah Si (hs649)
@@ -43,3 +24,26 @@ Click here to view [Research IT's team page](https://github.com/orgs/AguaClara/t
 #### Fall 2018
 * [Final Presentation Fall 2018](https://docs.google.com/presentation/d/1-QoraHOuBclcI7XyuwIauJNM1GMI7-DfFRD7bjVgbuA/edit?usp=sharing)
 * [Symposium Fall 2018](https://docs.google.com/presentation/d/1TwCIavRS4-H2GNFdUGRHLvQx1ZIpAdIK3Ce4uhv-Dnc/edit?usp=sharing)
+
+
+# AIDE Design Subteam
+### Team Goal
+The goal of the previous AIDE Design subteam was to create a minimum viable product of the aide_design package which will calculate the parameters required to design an AguaClara plant in Fusion 360.
+
+The package will take in user inputs from AIDE GUI and output a YAML file which contains the design parameters that can be parsed by AIDE Draw in order to update the Fusion templates.
+
+### Contacts
+* Oliver Leung (oal22@cornell.edu)
+* Ryan Richardson (rrr225@cornell.edu)
+
+Click here to view [AIDE Design's team page](https://github.com/orgs/AguaClara/teams/aide-design).
+
+### Presentations:
+* [Symposium Spring 2018](https://docs.google.com/presentation/d/1xEBxtsFOj9Vg3OqsJGKg5XGnLqnIBJ-bhff2sCJpQ-Q/edit?usp=sharing)
+* [Final Presentation Spring 2018](https://docs.google.com/presentation/d/1Wkr5UVobI0_qREkohgd2Pfmd97fylJNqvvzmdIT-oUc/edit?usp=sharing)
+
+# Other Contributors
+Thank you to our other current contributors!
+* **Monroe Weber-Shirk**: Technology Chair of [AguaClara Reach](https://www.aguaclarareach.org/) (monroews@gmail.com)
+* **Fletcher Chapin**: India Program Project Manager of [AguaClara Reach](https://www.aguaclarareach.org/) (fletchapin@gmail.com)
+* **Kevin Sarmiento**: Masters student of Civil and Environmental Engineering at Cornell University (ks2255@cornell.edu)
