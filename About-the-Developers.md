@@ -1,4 +1,4 @@
-# Intro
+# Introduction
 Currently, the AguaClara package is maintained primarily by the Research IT subteam at AguaClara Cornell. However, the `aguaclara.design` modules, which contain code to validate outputs of the AguaClara Infrastructure Design Engine (AIDE), and some of the `aguaclara.core` modules were built by the previous AIDE Design subteam. Contacts and additional information about active contributors are provided below.
 
 # Research IT Subteam
