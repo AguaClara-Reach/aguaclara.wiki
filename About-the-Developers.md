@@ -14,6 +14,7 @@ Click here to view [Research IT's team page](https://github.com/orgs/AguaClara/t
 
 ### Presentations:
 #### Fall 2020
+* [Final Presentation Fall 2020](https://docs.google.com/presentation/d/1dz9wwCMC9fMykJjODJx_KBoXG4-WmA7yYtD_DQ7L7l8/edit?usp=sharing)
 * [Symposium Fall 2020](https://docs.google.com/presentation/d/1XeAFKjz8TOmNrJUEjM03ifaPplwPDHwqZJWcz90hYm8/edit?usp=sharing)
 #### Fall 2019
 * [Final Presentation Fall 2019](https://docs.google.com/presentation/d/1HJrZ10SFkmXYvfoSvlmXB-HWWLU0OqDf3KEWKfgEl74/edit?usp=sharing)
